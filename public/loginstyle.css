@@ -1,0 +1,253 @@
+/* ================= HEADER ================= */
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 40px;
+  background: #fff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  height: 30px;
+}
+
+/* ================= LOGO ================= */
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: black;
+  text-align: left;
+}
+
+/* ================= NAVIGATION ================= */
+.nav-bar ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-bar ul li {
+  display: inline-block;
+}
+
+.nav-bar ul li a {
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+  color: black;
+  padding: 8px 16px;
+  border-radius: 20px; /* pill effect */
+  transition: all 0.3s ease;
+}
+
+.nav-bar ul li a:hover,
+.nav-bar ul li a.active {
+  background: black;
+  color: white;
+}
+
+/* ================= HAMBURGER MENU ================= */
+.hamburger {
+  display: none;
+  cursor: pointer;
+}
+
+.hamburger .line {
+  width: 25px;
+  height: 3px;
+  background: black;
+  margin: 5px;
+}
+
+/* ================= BODY ================= */
+body {
+  font-family: 'Open Sans', sans-serif;
+  background-color: #eff1f0;
+  margin: 0;
+  padding: 0;
+}
+
+/* ================= FORM BOX ================= */
+form {
+  width: 350px;              /* fixed width for center box */
+  margin: 30px auto;
+  padding: 30px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+#heading {
+  margin-top: 0;
+  color: black;
+  text-align: center;
+  font-size: 28px;
+}
+
+.input input,
+.password input,
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"] {
+  width: 100%;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 12px;
+  margin: 10px 0;
+  color: black;
+  box-sizing: border-box;
+}
+
+input:focus {
+  outline: none;
+  border: 1px solid #06C167;
+}
+
+/* ================= PASSWORD TOGGLE ================= */
+.password {
+  position: relative;
+}
+
+.bi, .fa-eye-slash {
+  position: absolute;
+  top: 28%;
+  right: 4%;
+  cursor: pointer;
+}
+
+/* ================= BUTTON ================= */
+button {
+  width: 100%;
+  background: black;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #333;
+}
+
+/* ================= RADIO BUTTONS ================= */
+.radio input {
+  transform: scale(1.3);
+  margin-right: 5px;
+}
+
+/* ================= SIGNIN LINK ================= */
+.regform .signin-up {
+  font-size: 16px;
+  text-align: center;
+  margin-top: 15px;
+}
+
+/* ================= IMAGE RADIO ================= */
+.image-radio-group {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.image-radio-group input[type="radio"] {
+  display: none;
+}
+
+.image-radio-group label {
+  cursor: pointer;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  padding: 5px;
+  transition: border 0.3s ease;
+  display: inline-block;
+}
+
+.image-radio-group img {
+  width: 100px;
+  height: auto;
+  border-radius: 8px;
+}
+
+.image-radio-group input[type="radio"]:checked + label {
+  border: 2px solid #06C167; /* Green border for selected */
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 767px) {
+  form {
+    width: 300px;
+    padding: 20px;
+  }
+
+  .logo {
+    font-size: 22px;
+    text-align: center;
+  }
+
+  #heading {
+    font-size: 22px;
+  }
+
+  button {
+    font-size: 14px;
+  }
+
+  .input input,
+  .password input {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .radio input {
+    transform: scale(1.1);
+  }
+
+  .image-radio-group img {
+    width: 80px;
+  }
+
+  .hamburger {
+    display: block;
+  }
+
+  .nav-bar {
+    height: 0;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    right: 0;
+    width: 100%;
+    background-color: #06C167;
+    transition: 0.3s;
+    overflow: hidden;
+  }
+
+  .nav-bar.active {
+    height: 300px;
+  }
+
+  .nav-bar ul {
+    display: block;
+    margin: 40px auto;
+    text-align: center;
+    opacity: 0;
+    transition: 0.3s;
+  }
+
+  .nav-bar.active ul {
+    opacity: 1;
+  }
+
+  .nav-bar ul li a {
+    display: block;
+    margin: 10px 0;
+  }
+}

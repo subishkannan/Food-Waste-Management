@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile - Kindify</title>
+  <link rel="stylesheet" href="home.css">
+  <link rel="stylesheet" href="profile.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+<header>
+  <div class="logo">Kind<b style="color:#06C167;">ify</b></div>
+  <div class="hamburger">
+    <div class="line"></div>
+    <div class="line"></div>
+    <div class="line"></div>
+  </div>
+  <nav class="nav-bar">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="profile.html" class="active">Profile</a></li>
+      <li><a href="loginindex.html">Register</a></li>
+        <li><a href="signin.html">Sign In</a></li>
+    </ul>
+  </nav>
+</header>
+
+<script>
+  let hamburger=document.querySelector(".hamburger");
+  hamburger.onclick=function(){
+    let navBar=document.querySelector(".nav-bar");
+    navBar.classList.toggle("active");
+  }
+</script>
+
+<div class="profile">
+  <section class="cover"></section>
+
+  <div class="profilebox">
+    <p class="heading" style="text-align:left;font-size:30px;">
+        <img src="img/user.png" alt="Profile" style="width:40px;height:25px;padding-right:10px;position:relative;">
+
+  
+      
+    </p>
+
+    <div class="info">
+      <p>Name : Subish</p><br>
+      <p>Email : subish@example.com</p><br>
+      <p>Gender : Male</p><br>
+      <a href="#" class="edit-btn">Edit</a>
+    </div>
+
+    <br><br><hr><br>
+
+    <p class="heading">Your Donations</p>
+
+    <div class="table-container">
+      <div class="table-wrapper">
+        <table class="table">
+          <thead>
+            <tr>
+              <th>Food</th>
+              <th>Quantity</th>
+              <th>Date/Time</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Rice</td><td>5kg</td><td>Jan 5, 2025</td><td>Completed</td></tr>
+            <tr><td>Bread</td><td>20 packs</td><td>Jan 10, 2025</td><td>Processing</td></tr>
+            <tr><td>Milk</td><td>10L</td><td>Jan 12, 2025</td><td>Completed</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>
